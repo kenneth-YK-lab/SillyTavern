@@ -12,3 +12,8 @@ LLM Frontend for Power Users
 ## License
 
 AGPL-3.0
+
+
+
+这是 Kenneth 的私人定制版酒馆
+
